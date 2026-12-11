@@ -1,0 +1,180 @@
+@font-face {
+  font-family: TikTok;
+  src: url(/fonts/TikTokSans-VariableFont_opsz\,slnt\,wdth\,wght.ttf);
+}
+body {
+  max-width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  font-family: TikTok;
+}
+a {
+  text-decoration: none;
+  color: black;
+}
+header {
+  width: 100%;
+  border-bottom: 2px solid black;
+  margin-bottom: 20px;
+  padding-top: 2%;
+  padding-bottom: 2%;
+  justify-content: center;
+}
+nav {
+  padding-left: 5px;
+  width: 90%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+ul li {
+  list-style-type: none;
+  margin-right: 4px;
+  white-space: nowrap;
+}
+ul {
+  margin: 0;
+  padding: 0;
+}
+#menuZone {
+  width: 80%;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+}
+.menu {
+  width: 70%;
+  justify-content: space-around;
+  align-items: center;
+  justify-self: center;
+  font-size: 21px;
+}
+.row {
+  display: flex;
+  flex-direction: row;
+}
+.column {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+h2 {
+  font-size: 40px;
+}
+label {
+  font-size: 20px;
+}
+#logo {
+  width: 30%;
+  min-height: 50px;
+  max-height: 80px;
+  min-width: 50px;
+  max-width: 80px;
+}
+.icon {
+  min-width: 10px;
+  max-width: 22px;
+  min-height: 10px;
+  max-height: 22px;
+  margin-right: 5px;
+}
+.icons {
+  width: 10%;
+  justify-content: space-around;
+  align-items: center;
+  justify-self: flex-start;
+  margin-right: 20px;
+}
+footer {
+  margin-top: auto;
+  margin-bottom: 14px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-self: center;
+}
+main {
+  flex: 1;
+  justify-self: flex-start;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+}
+footer {
+  margin-top: 4%;
+  justify-self: flex-end;
+}
+#burgerMenu {
+  display: none;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: rgb(255, 255, 255);
+  border: 0;
+  z-index: 10;
+  flex-shrink: 0;
+}
+#burgerMenu img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 50%;
+}
+
+.activeBurgerMenu {
+  z-index: 5;
+  width: 100%;
+  height: 100%;
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  right: 0;
+  left: 0;
+  padding: 0;
+  margin: 0;
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(0, 0, 0);
+}
+
+.activeBurgerMenu ul li a {
+  font-size: 30px;
+  color: aliceblue;
+}
+
+.activeBurgerMenu ul {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  row-gap: 40px;
+}
+
+@media (max-width: 900px) {
+  #burgerMenu {
+    display: flex;
+  }
+  #menuZone {
+    display: none;
+  }
+}
+
+@keyframes activeBMInitt {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+.animationActiveBM {
+  animation: activeBMInitt 0.5s;
+}

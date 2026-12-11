@@ -13,14 +13,14 @@ const activateBurgerMenu = () => {
     menuUl.classList.remove("row");
     activeBurgerMenu.style.display = "flex";
     burgerMenu.style.backgroundColor = "rgb(0, 0, 0)";
-    burgerMenuImg.src = "../images/burgerMenu/burgerMenuWhite.png";
+    burgerMenuImg.src = "images/burgerMenu/burgerMenuWhite.png";
     activeBurgerMenu.classList.add("animationActiveBM");
     activeBurgerMenu.addEventListener("animationend", () => {
       activeBurgerMenu.classList.remove("animationActiveBM");
     });
   } else {
     burgerMenu.style.backgroundColor = "rgba(255,255,255,1)";
-    burgerMenuImg.src = "../images/burgerMenu/burgerMenu.png";
+    burgerMenuImg.src = "images/burgerMenu/burgerMenu.png";
     activeBurgerMenu.style.display = "none";
     activeBurgerMenu.removeChild(menuUl);
     menuZone.appendChild(menuUl);

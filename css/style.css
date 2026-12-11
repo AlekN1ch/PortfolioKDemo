@@ -1,6 +1,6 @@
 @font-face {
   font-family: TikTok;
-  src: url(/fonts/TikTokSans-VariableFont_opsz\,slnt\,wdth\,wght.ttf);
+  src: url(../fonts/TikTokSans-VariableFont_opsz\,slnt\,wdth\,wght.ttf);
 }
 body {
   max-width: 100%;

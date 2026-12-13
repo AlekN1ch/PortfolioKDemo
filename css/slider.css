@@ -65,3 +65,15 @@ body {
   border: 2px solid white;
   background-color: rgba(0, 0, 0, 0.341);
 }
+@media (max-width:600px) {
+  .slide {
+    width: 80%;
+  }
+  #slider-window{
+    height: 70vh;
+    aspect-ratio: none;
+  }
+  .slider-controls button {
+    width: 10%;
+  }
+}
